@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechCon 2025</title>
+    <!-- Font Awesome Linking -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- CSS Linking -->
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to GeeksforGeeks TechCon 2025</h1>
+        <p>The ultimate Technology and Programing Conference</p>
+    </header>
+    
+    
+    <nav class="navBar">
+       <div class="navDiv">
+            <ul>
+                <div class="dropdown">
+                    <li>About</li>
+                    <ul class="ddContent">
+                        <a href="#">Link 1</a>
+                        <a href="#">Link 2</a>
+                        <a href="#">Link 3</a>
+                    </ul>
+                </div>
+                <li>Schedule</li>
+                <li>Speakers</li>
+                <li>Contact</li>
+                <div class="tooltip">
+                    <li><span class="tooltiptext">Notification </span>
+                    <a href="#"><i class="fa-regular fa-bell"></i></a></li>
+                </div>
+            </ul>
+       </div>
+    </nav>
+    
+    
+    <!-- Section One -->
+    <section class="about">
+        <h2>About the Event</h2>
+        <p>GeeksforGeeeks TechCon 2025 brings toghether leading minds in programming, tech, and innovation. Join us for a day of insightful talks, hands on workshops, and opportunity to network with fellow geeks and professionals from all around the world.</p>
+    </section>
+    
+    
+    <!-- Section Two -->
+    <section class="event">
+        <h1>Event Schedule</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Session</th>
+                    <th>Contest</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>9:00 AM</td>
+                    <td>Opening Keynote</td>
+                    <td>GeeksforGeeks Coding Platform</td>
+                </tr>
+                <tr class="kumar">
+                    <td>10:30 AM</td>
+                    <td>Understanding AI and Machine Learning</td>
+                    <td>Mr Arvind Kumar</td>
+                </tr>
+                <tr>
+                    <td>1:00 PM</td>
+                    <td>Lunch Break</td>
+                    <td>-</td>
+                </tr>
+                <tr class="gupta">
+                    <td>2:00 PM</td>
+                    <td>Exploring the Future of Cloud computing</td>
+                    <td>Ms. Neha Gupta</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    
+    
+    <!-- Section Three -->
+    <section class="speakers">
+        <h1>Meet the Speakers</h1>
+        <p><b>Dr Radkha Sharma:</b> AI Expert and Researcher</p>
+        <p><b>Mr. Arvind Kumar:</b> Senior Data Scientist at TechWave</p>
+        <p><b>Ms. Neha Gupta:</b> Cloud Computing Specialist at CloudTech</p>
+        <p><b>Ms. Sandeep Reddy:</b> Full Stack Developer and Open-Source Contributor</p>
+    </section>
+     
+    <!-- Section Four -->
+    <section class="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <label for="name"><b>Name:</b></label><br><br>
+            <input type="text" id="name" name="name" size="60px"><br><br>
+            <label for="email"><b>E-mail:</b></label><br><br>
+            <input type="email" name="email" id="email" required size="60px"><br><br>
+            <label for="message"><b>Message:</b></label><br><br>
+            <textarea id="message" rows="4" cols="60px"></textarea><br><br>
+            <button type="submit"><b>Send</b></button>
+        </form>
+    </section>
+</body>
+</html>

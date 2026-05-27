@@ -1,0 +1,182 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background-color: #f5f5f5;
+}
+header{
+    height: 120px;
+    width: 100%;
+    color: #ffffff;
+    align-items: center;
+    justify-items: center;
+    background-color: #87ceeb;
+    line-height: 2.1;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+header p{
+    font-size: 13px;
+}
+.navBar{
+    background-color: #d3d3d3;
+    height: 40px;
+    width: 100%;
+    font-weight: 400;
+    padding-left: 15px;
+    padding-right: 15px;
+    cursor: pointer;
+}
+.navDiv{
+    width: 100%;
+}
+ul{
+    display: flex;
+    justify-content: center;
+}
+.tooltip a{
+    color: #000000;
+}
+.navDiv ul li{
+    list-style: none;
+    display: inline-block;
+    margin-right: 50px;
+    margin-top: 5px;
+}
+.navDiv ul li:hover{
+    text-decoration: underline;
+    color: #ffffff;
+}
+.tooltip{
+    position: relative;
+    display: inline-block;
+}
+.tooltip .tooltiptext{
+    visibility: hidden;
+    background-color: #000000;
+    width: 120px;
+    bottom: 100%;
+    left: 50%;
+    margin-left: -60px;
+    color: #fff;
+    text-align: center;
+    padding: 3px 0;
+    border-radius: 6px;
+    position: absolute;
+    z-index: 1;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+.tooltip .tooltiptext::after{
+    content: " ";
+    position: absolute;
+    top: 100%;
+    left: 30%;
+    margin-left: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: black transparent transparent transparent;
+}
+.tooltip:hover .tooltiptext{
+    visibility: visible;
+    opacity: 1;
+}
+.about{
+    margin: 30px;
+    border-radius: 10px;
+    padding: 30px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.about p{
+    margin-top: 20px;
+}
+.event{
+    margin: 30px;
+    border-radius: 10px;
+    padding:30px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+table{
+    width: 90%;
+    margin-top: 20px;
+}
+table, th, td{
+    border: 1px solid black;
+    border-collapse: collapse;
+    /* border-radius: 10px; */
+}
+th, td{
+    text-align: center;
+    padding: 5px;
+}
+th, .gupta, .kumar{
+    background-color: #f5f5f5;
+}
+.speakers{
+    margin: 30px;
+    border-radius: 10px;
+    padding: 30px;
+    line-height: 1.8;
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.speakers p{
+    margin-top: 20px;
+}
+.speakers b{
+    color: #ff6347;
+}
+.contact{
+    margin: 30px;
+    border-radius: 10px;
+    padding: 30px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.contact form{
+    margin-top: 40px;
+    margin-left: 120px;
+}
+.contact button{
+    padding: 4px 175px ;
+    cursor: pointer;
+    border: none;
+    
+}
+.contact button:hover{
+    background-color: #008000;
+    color: #ffffff;
+}
+#name:focus, #email:focus, #message:focus{
+    outline: none;
+}
+
+.dropdown{
+  position: relative;
+  display: inline-block;
+}
+.ddContent{
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 70px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+.ddContent a{
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+.ddContent a:hover {
+    background-color: #f1f1f1
+}
+.dropdown:hover .ddContent {
+  display: block;
+}
+
